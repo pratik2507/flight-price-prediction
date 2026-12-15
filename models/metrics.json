@@ -1,0 +1,82 @@
+{
+  "rows": 300259,
+  "flights": 1569,
+  "test_rows": 53633,
+  "test_flights": 314,
+  "best_params": {
+    "subsample": 1.0,
+    "reg_lambda": 5,
+    "min_child_weight": 20,
+    "max_depth": 8,
+    "learning_rate": 0.03,
+    "colsample_bytree": 0.7
+  },
+  "results": {
+    "baseline_route_median": {
+      "r2": 0.8635,
+      "mae": 4626,
+      "rmse": 7947,
+      "mape_pct": 39.3
+    },
+    "ridge": {
+      "r2": 0.865,
+      "mae": 4351,
+      "rmse": 7902,
+      "mape_pct": 26.7
+    },
+    "xgboost_default": {
+      "r2": 0.9451,
+      "mae": 2648,
+      "rmse": 5040,
+      "mape_pct": 15.8
+    },
+    "xgboost_tuned": {
+      "r2": 0.9487,
+      "mae": 2595,
+      "rmse": 4873,
+      "mape_pct": 15.8
+    },
+    "xgboost_tuned_random_split": {
+      "r2": 0.9749,
+      "mae": 1951,
+      "rmse": 3600,
+      "mape_pct": 12.1
+    }
+  },
+  "tuned_by_cabin": {
+    "Business": {
+      "r2": 0.5932,
+      "mae": 6415,
+      "rmse": 8690,
+      "mape_pct": 12.9
+    },
+    "Economy": {
+      "r2": 0.7142,
+      "mae": 1125,
+      "rmse": 1957,
+      "mape_pct": 16.9
+    }
+  },
+  "price_band_10_90": {
+    "Business": [
+      0.806,
+      1.216
+    ],
+    "Economy": [
+      0.767,
+      1.325
+    ]
+  },
+  "importance": {
+    "cabin": 0.8349,
+    "route": 0.066,
+    "airline": 0.0555,
+    "last_week": 0.0136,
+    "days_left": 0.0113,
+    "stops": 0.0081,
+    "arrival_slot": 0.0039,
+    "duration_hours": 0.0033,
+    "departure_slot": 0.0029,
+    "departure_weekday": 0.0005
+  }
+}
